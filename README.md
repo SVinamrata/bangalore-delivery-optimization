@@ -143,7 +143,7 @@ Insight: Realistic ETA-setting (35 min) achieves similar late rate as policy opt
 |------|-------------|
 | `orders_real.xlsx` | Main project file — orders_real, Data, Dashboard, Solver_Shifts sheets |
 | `delivery_ops_memo_final.docx` | One-page business recommendation memo |
-| `project_guide.docx` | Complete project explanation with all SQL queries, Excel formulas, and interview prep |
+| `project_guide_v2.docx` | Complete project explanation with all SQL queries, Excel formulas, and interview prep |
 | `orders_clean2.csv` | Clean 2,988-row dataset exported from SQLite |
 
 ---
