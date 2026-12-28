@@ -148,10 +148,4 @@ Insight: Realistic ETA-setting (35 min) achieves similar late rate as policy opt
 
 ---
 
-## Resume Bullet
-
-> Built end-to-end ops optimization on real Bangalore food delivery data (Kaggle, 2,988 orders, 60 riders). COUNTIFS policy simulation with peak-hour aware rating filter identified optimal rider assignment rules. Retrospective segmentation shows low-risk cohort late rate of 17.26% vs 29.35% baseline — 41.2% below baseline. Validated on 20% holdout (< 3% variance). Key interventions: eliminate over-batching (linked to India's 2026 Labour Ministry gig worker intervention) and restrict peak hours (5–9PM) to 4.7+ rated riders. Model serves 75.6% of orders within 30% rejection constraint. Tools: SQL (DB Browser SQLite), Excel Solver (Evolutionary).
-
----
-
 *Dataset: Kaggle Food Delivery Time Prediction (gauravmalik26) | Tools: SQL, Excel Solver | 2026*
